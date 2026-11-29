@@ -8,18 +8,7 @@
 
 ## 下载
 
-安装包只在 [Releases](https://github.com/Hisuifeng/Nyako_Launcher/releases) 页发布，每次发布包含两个文件：
-
-| 文件 | 说明 |
-| --- | --- |
-| `Nyako-Launcher-<版本>-win64.zip` | 便携版，解压即用，无需安装 |
-| `Nyako-Launcher-<版本>-win64.zip.sha256` | 对应压缩包的 SHA-256 |
-
-下载后先校验，哈希一致再运行：
-
-```powershell
-Get-FileHash .\Nyako-Launcher-0.1.1-win64.zip -Algorithm SHA256
-```
+安装包只在 [Releases](https://github.com/Hisuifeng/Nyako_Launcher/releases) 页发布，每次发布包含安装包和可执行文件两个文件。
 
 发布分为两个通道：**稳定版**（验收通过后发布）和**预览版**（提前试用，可能带已知问题）。可在启动器「关于」页查看当前版本并切换更新通道。
 
@@ -29,7 +18,6 @@ Get-FileHash .\Nyako-Launcher-0.1.1-win64.zip -Algorithm SHA256
 
 - Windows 10 / 11 64 位
 - WebView2 Runtime（系统一般自带，缺失时启动器会提示安装）
-- Java 17 及以上（可让启动器自动安装）
 
 ## 反馈问题
 
